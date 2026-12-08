@@ -2,7 +2,7 @@
 
 ### Thomas Pleiner
 
-.NET developer at RUBICON IT · MSc Software Engineering student · building [Marrow](https://github.com/tho-ple/marrow), an open-source tool for spec-driven development with Claude Code.
+.NET developer at RUBICON IT · building [Marrow](https://github.com/tho-ple/marrow), an open-source tool for spec-driven development with Claude Code.
 
 The banner above is a Game of Life world that a GitHub Action moves forward every hour ([how](https://github.com/tho-ple/life-banner)). Click it to watch it run live.
 
